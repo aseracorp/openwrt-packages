@@ -8,12 +8,12 @@
 include $(TOPDIR)/rules.mk
 
 PKG_NAME:=snapraid
-PKG_VERSION:=15.2
+PKG_VERSION:=15.3
 PKG_RELEASE:=6
 
 PKG_SOURCE:=$(PKG_NAME)-$(PKG_VERSION).tar.gz
 PKG_SOURCE_URL:=https://github.com/amadvance/snapraid/releases/download/v$(PKG_VERSION)
-PKG_HASH:=0740169f66c506c29846a5aef57d2b11ffe5c354c5bb0ba260f2b5f328f985c5
+PKG_HASH:=2844cbfa7838dc9546ce7349820b56b4b17581d38844e899e4799a0f3abb4431
 
 PKG_MAINTAINER:=aseracorp <noreply@aseracorp.dev>
 PKG_LICENSE:=GPL-3.0-or-later
